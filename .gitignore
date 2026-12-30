@@ -1,0 +1,15 @@
+node_modules/
+dist/
+archive/
+tests/archive.test.js
+tests/host.test.js
+tests/native-demo.js
+release/store-notes.md
+.env
+.env.*
+*.pem
+*.key
+*.crx
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "X 早期作品",
+  "version": "0.4.0",
+  "description": "在 X 个人主页一键查看 2024 年前的图片和视频，点预览打开原帖。",
+  "action": {
+    "default_title": "查看 2024 年前的作品",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "background": {
+    "service_worker": "toolbar.js"
+  },
+  "options_page": "guide.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "core.js",
+        "results.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
