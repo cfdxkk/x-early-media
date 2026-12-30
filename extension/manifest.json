@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "X 早期作品",
-  "version": "0.4.0",
+  "name": "前 AI 时代作品",
+  "version": "0.4.1",
   "description": "在 X 个人主页一键查看 2024 年前的图片和视频，点预览打开原帖。",
   "action": {
-    "default_title": "查看 2024 年前的作品",
+    "default_title": "前 AI 时代作品",
     "default_icon": {
       "16": "icons/16.png",
       "32": "icons/32.png"

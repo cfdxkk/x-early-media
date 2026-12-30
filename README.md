@@ -1,14 +1,14 @@
-# X 早期作品
+# 前 AI 时代作品
 
 在 X 个人主页点一次 **「查看 2024 年前的作品」**，直接浏览该账号在 2024 年 1 月 1 日之前发布的图片和视频。适用于 Chrome 和 Edge。无需申请 API、充值或安装后台服务。
 
-[下载扩展 ZIP](https://github.com/cfdxkk/x-early-media/raw/main/downloads/x-early-media-0.4.0.zip) · [版本说明](https://github.com/cfdxkk/x-early-media/releases/latest) · [隐私政策](PRIVACY.md) · [MIT 许可](LICENSE)
+[下载扩展 ZIP](https://github.com/cfdxkk/x-early-media/raw/main/downloads/x-early-media-0.4.1.zip) · [版本说明](https://github.com/cfdxkk/x-early-media/releases/latest) · [隐私政策](PRIVACY.md) · [MIT 许可](LICENSE)
 
 ![扩展在本地模拟搜索页展示三条可点击的预览](release/images/02-results.png)
 
 ## 安装
 
-1. [下载扩展 ZIP](https://github.com/cfdxkk/x-early-media/raw/main/downloads/x-early-media-0.4.0.zip)，解压到固定目录。也可以直接使用源码中的 `extension` 目录。
+1. [下载扩展 ZIP](https://github.com/cfdxkk/x-early-media/raw/main/downloads/x-early-media-0.4.1.zip)，解压到固定目录。也可以直接使用源码中的 `extension` 目录。
 2. 在 Chrome 打开 `chrome://extensions/`，在 Edge 打开 `edge://extensions/`。开启开发者模式，选择「加载已解压的扩展程序」，选中包含 `manifest.json` 的目录。
 3. 刷新已打开的 X 页面。更新本地版本时，在扩展管理页重新加载该扩展，然后刷新 X。
 

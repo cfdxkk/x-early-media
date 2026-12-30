@@ -14,6 +14,7 @@ const manifest=require('../extension/manifest.json');
   try {
     context.setDefaultTimeout(7000);
     const worker=context.serviceWorkers()[0] || await context.waitForEvent('serviceworker');
+    assert.equal(await worker.evaluate(()=>chrome.runtime.getManifest().name),manifest.name);
     const searches=[];
     const unexpected=[];
     await context.route(/^https?:\/\//,route=>{
@@ -47,6 +48,7 @@ const manifest=require('../extension/manifest.json');
     const info=await toolbar();
     await info.getByRole('heading',{name:'查看 2024 年前的作品'}).waitFor();
     await info.getByText(/无需配置 API/).waitFor();
+    assert.equal(await info.title(),manifest.name+' · 使用说明');
     assert.equal(searches.length,1);
     assert.deepEqual(unexpected,[]);
     console.log('PASS toolbar (simulated click): no join date, single X search, guide outside profiles, no native permission');

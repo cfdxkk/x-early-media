@@ -5,6 +5,7 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const extension = path.resolve(__dirname, '../extension');
+const displayName = require('../extension/manifest.json').name;
 const out = path.resolve(__dirname, 'images');
 const handle = 'DemoGallery_23';
 const art = [
@@ -48,7 +49,7 @@ function card(n) {
 function page(query) {
   const intro=query?'按时间浏览搜索结果，点缩略图查看原帖。':'进入个人主页，点右上角按钮即可搜索。';
   return '<!doctype html><html lang="zh-CN"><meta charset="utf-8">'+style+
-    '<aside><img src="'+icon+'"><h1>X 早期作品</h1><p>'+intro+'</p><small>功能演示 · 模拟页面和数据</small></aside><main>'+
+    '<aside><img src="'+icon+'"><h1>'+displayName+'</h1><p>'+intro+'</p><small>功能演示 · 模拟页面和数据</small></aside><main>'+
     (query?'<section><div class="query">'+query+'</div><nav>热门<strong>最新</strong><span>用户</span><span>媒体</span></nav></section>'+dates.map((_,n)=>card(n)).join(''):
     '<section><b>山间画集</b></section><img class="cover" src="https://pbs.twimg.com/media/fixture2.svg"><section><img src="'+icon+'"><h2>山间画集</h2><span>@'+handle+'</span><p>用插画记录季节和山色。</p><nav><strong>帖子</strong><span>回复</span><span>媒体</span></nav></section>'+card(0))+'</main></html>';
 }
