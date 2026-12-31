@@ -2,11 +2,17 @@
 
 在 X 个人主页点一次 **「查看 2024 年前的作品」**，直接浏览该账号在 2024 年 1 月 1 日之前发布的图片和视频。适用于 Chrome 和 Edge。无需申请 API、充值或安装后台服务。
 
-[下载扩展 ZIP](https://github.com/cfdxkk/x-early-media/raw/main/downloads/x-early-media-0.4.1.zip) · [版本说明](https://github.com/cfdxkk/x-early-media/releases/latest) · [隐私政策](PRIVACY.md) · [MIT 许可](LICENSE)
+**[从 Chrome 网上应用店安装](https://chromewebstore.google.com/detail/%E5%89%8D-ai-%E6%97%B6%E4%BB%A3%E4%BD%9C%E5%93%81/dnabedbjbdffbbpamfoojplamijhfpml)** · [下载扩展 ZIP](https://github.com/cfdxkk/x-early-media/raw/main/downloads/x-early-media-0.4.1.zip) · [版本说明](https://github.com/cfdxkk/x-early-media/releases/latest) · [隐私政策](PRIVACY.md) · [MIT 许可](LICENSE)
 
 ![扩展在本地模拟搜索页展示三条可点击的预览](release/images/02-results.png)
 
 ## 安装
+
+### 从 Chrome 网上应用店安装（推荐）
+
+打开[「前 AI 时代作品」商店页面](https://chromewebstore.google.com/detail/%E5%89%8D-ai-%E6%97%B6%E4%BB%A3%E4%BD%9C%E5%93%81/dnabedbjbdffbbpamfoojplamijhfpml)，点击「添加至 Chrome」并确认安装。刷新已打开的 X 页面即可使用，无需开启开发者模式。
+
+### 手动安装（Chrome 或 Edge）
 
 1. [下载扩展 ZIP](https://github.com/cfdxkk/x-early-media/raw/main/downloads/x-early-media-0.4.1.zip)，解压到固定目录。也可以直接使用源码中的 `extension` 目录。
 2. 在 Chrome 打开 `chrome://extensions/`，在 Edge 打开 `edge://extensions/`。开启开发者模式，选择「加载已解压的扩展程序」，选中包含 `manifest.json` 的目录。
